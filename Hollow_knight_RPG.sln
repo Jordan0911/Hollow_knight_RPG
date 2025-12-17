@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hollow_knight_RPG", "Hollow_knight_RPG.csproj", "{293E7989-E787-44E1-835F-1EE2831BCFFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{293E7989-E787-44E1-835F-1EE2831BCFFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{293E7989-E787-44E1-835F-1EE2831BCFFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{293E7989-E787-44E1-835F-1EE2831BCFFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{293E7989-E787-44E1-835F-1EE2831BCFFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
